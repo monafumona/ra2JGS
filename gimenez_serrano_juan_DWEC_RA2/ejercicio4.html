@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ejercicio 1</title>
+</head>
+<body>
+	<form name="datos" >
+		<label for="numero1">Introduce el primer número:</label>
+		<input type="number" name="numero1" id="numero1">
+		<br>
+	</form>
+	<button id="boton" onclick="sumanumero()">Aceptar</button>
+	<br>
+	<label id="resultado"></label>
+    <script>
+        var suma = 0;
+        var contador = 0;
+        
+        function sumanumero() {
+            contador++;
+            let numero = Number(document.getElementById("numero1").value);
+            suma += numero 
+            if(suma>100){
+                document.getElementById("resultado").innerHTML = `Total acumulado: ${suma} | Contador: ${contador}`;
+                document.getElementById("boton").disabled = true;
+            }
+            document.getElementById("numero1").value = 0
+        }
+</script>
+</body>
+</html>

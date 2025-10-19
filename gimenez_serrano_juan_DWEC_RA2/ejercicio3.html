@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ejercicio 1</title>
+</head>
+<body>
+	<form name="datos" >
+		<label for="numero1">Introduce el primer número:</label>
+		<input type="text" name="numero1" id="numero1">
+		<br>
+	</form>
+	<button id="boton" onclick="sumanumero()">Aceptar</button>
+	<br>
+	<label id="resultado"></label>
+    <script>
+	function sumanumero() {
+        let suma = 0;
+		let numero1 = document.getElementById("numero1").value;
+        if (isNaN(numero1)){
+            document.getElementById("resultado").innerHTML = `El valor introducido ${numero1} no es un número`;
+        }else{
+            for(let i=1;i<=numero1;i++){
+                suma +=i;
+            }
+        }
+        document.getElementById("resultado").innerHTML = `La suma de los numero del 1 al ${numero1} es ${suma}`;
+	}
+</script>
+</body>
+</html>
